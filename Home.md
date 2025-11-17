@@ -34,7 +34,7 @@
 - **[ETLintermedio.ipynb](https://github.com/aneira3/ProyectoSaludAmbiental39/blob/main/Proceso%20ETL/ETLintermedio.ipynb)**  
   Implementación en Python (Pandas) del proceso ETL intermedio para limpieza, normalización y unificación de datos antes de la carga en la nube.  
 - **[Transformaciones.ipynb](https://github.com/aneira3/ProyectoSaludAmbiental39/blob/main/Proceso%20ETL/Transformaciones.ipynb)**  
-  Notebook con las transformaciones aplicadas a las bases de datos de morbilidad, población y contaminación.  
+  Notebook explicando las transformaciones que se van a aplicar a las bases de datos de morbilidad, población y contaminación en el Data Fusion.
 - **[ETL_SaludAmbiental-cdap-data-pipeline.json](https://github.com/aneira3/ProyectoSaludAmbiental39/blob/main/Proceso%20ETL/ETL_SaludAmbiental-cdap-data-pipeline.json)**  
   Archivo JSON de configuración del pipeline en Cloud Data Fusion, utilizado para integrar automáticamente los datos en BigQuery dentro de la arquitectura GCP.
 
